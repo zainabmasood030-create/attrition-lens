@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="AttritionLens logo">
+  <rect width="64" height="64" rx="16" fill="#245B45"/>
+  <rect x="3" y="3" width="58" height="58" rx="13" stroke="#8BAE9A" stroke-opacity="0.35" stroke-width="1.5"/>
+  <circle cx="29" cy="29" r="15" stroke="#FFFFFF" stroke-width="3"/>
+  <path d="M40.5 40.5L50 50" stroke="#8BAE9A" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M23 34V28M29 34V22M35 34V26" stroke="#FFFFFF" stroke-width="2.8" stroke-linecap="round"/>
+</svg>
